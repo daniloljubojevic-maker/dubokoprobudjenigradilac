@@ -1,0 +1,61 @@
+TalentName,Str: number,Ftd: number,Agil: number,Int: number,wlp: number,chr: number,elm: number
+Conditioned Runner,Str: 0,Ftd: 25,Agil: 25,Int: 0,wlp: 0,chr: 0,elm: 0
+Exoskeleton,Str: 0,Ftd: 40,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Spine Cutter,Str: 25,Ftd: 0,Agil: 25,Int: 0,wlp: 0,chr: 0,elm: 0
+To The Finish,Str: 0,Ftd: 50,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Unwavering Resolve,Str: 40,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Showstopper,Str: 40,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Tough Love,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 25,elm: 0
+Disbelief,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 25,chr: 0,elm: 0
+Overflowing Dam,Str: 0,Ftd: 0,Agil: 0,Int: 40,wlp: 0,chr: 0,elm: 0
+Ghost,Str: 0,Ftd: 0,Agil: 40,Int: 0,wlp: 0,chr: 0,elm: 0
+Harsh Response,Str: 25,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Speed Demon,Str: 0,Ftd: 0,Agil: 25,Int: 0,wlp: 0,chr: 0,elm: 0
+Dazing Finisher,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 55,elm: 0
+Breathing Exercise,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 5,chr: 0,elm: 0
+Neuroplasticity,Str: 0,Ftd: 0,Agil: 0,Int: 35,wlp: 35,chr: 35,elm: 0
+Return to the Dark Ages,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Million Ton Piercer,Str: 100,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Brick Wall,Str: 0,Ftd: 100,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Piercing Will,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 100,chr: 0,elm: 0
+Collapsed Lung,Str: 100,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Reinforced Armor,Str: 0,Ftd: 50,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Last Resort,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 35,chr: 0,elm: 0
+Master Craftsman,Str: 0,Ftd: 0,Agil: 0,Int: 45,wlp: 0,chr: 0,elm: 0
+Ether Conduit,Str: 0,Ftd: 0,Agil: 0,Int: 30,wlp: 0,chr: 0,elm: 0
+Charismatic Cast,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 25,elm: 0
+Risky Moves,Str: 0,Ftd: 0,Agil: 25,Int: 0,wlp: 0,chr: 0,elm: 0
+Safety Dance,Str: 0,Ftd: 0,Agil: 25,Int: 0,wlp: 0,chr: 0,elm: 0
+Observation,Str: 0,Ftd: 0,Agil: 25,Int: 0,wlp: 0,chr: 0,elm: 0
+Jetstriker,Str: 0,Ftd: 0,Agil: 75,Int: 0,wlp: 0,chr: 0,elm: 0
+Cult of Personality,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 100,elm: 0
+Audacity,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 100,elm: 0
+Not A Scratch,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 100,chr: 0,elm: 0
+Had Enough,Str: 100,Ftd: 0,Agil: 0,Int: 0,wlp: 100,chr: 0,elm: 0
+Cope Through Comedy,Str: 0,Ftd: 100,Agil: 0,Int: 0,wlp: 0,chr: 100,elm: 0
+Shattering Blow,Str: 40,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Piercing Blow,Str: 80,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Berserk,Str: 80,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Warrior's Respite,Str: 0,Ftd: 15,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Bulldozer,Str: 0,Ftd: 25,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Impervious Slumber,Str: 0,Ftd: 50,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Thresher Claws,Str: 25,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Carnivore,Str: 5,Ftd: 0,Agil: 0,Int: 0,wlp: 5,chr: 0,elm: 0
+Kick Off,Str: 0,Ftd: 0,Agil: 20,Int: 0,wlp: 0,chr: 0,elm: 0
+Vanishing Followup,Str: 0,Ftd: 0,Agil: 50,Int: 0,wlp: 0,chr: 0,elm: 0
+Air Counter,Str: 0,Ftd: 0,Agil: 65,Int: 0,wlp: 0,chr: 0,elm: 0
+Tap Dancer,Str: 0,Ftd: 0,Agil: 65,Int: 0,wlp: 0,chr: 0,elm: 0
+Perfect Flash,Str: 0,Ftd: 0,Agil: 0,Int: 25,wlp: 0,chr: 0,elm: 0
+Everchanging Aegis,Str: 0,Ftd: 0,Agil: 0,Int: 25,wlp: 0,chr: 0,elm: 0
+Eureka,Str: 0,Ftd: 0,Agil: 0,Int: 30,wlp: 0,chr: 0,elm: 0
+Heretic's Sutra,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 80,chr: 0,elm: 0
+Old Habits Die Hard,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 25,chr: 0,elm: 0
+Golden Tongue,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 40,elm: 0
+Manipulator,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 75,elm: 0
+Unnecessary Theatrics,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 75,elm: 0
+Grip Eater,Str: 10,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Swift Blade,Str: 0,Ftd: 0,Agil: 10,Int: 0,wlp: 0,chr: 0,elm: 0
+Last Stand,Str: 0,Ftd: 25,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+A World Without Song,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 50,chr: 0,elm: 0
+Iron Will,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 40,chr: 0,elm: 0
+Raging Bull,Str: 50,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0

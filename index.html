@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Billy Joe</title>
+    <style>
+        
+        .stat-row {
+            margin-bottom: 8px;
+        }
+        .stat-row label {
+            display: inline-block;
+            width: 100px; 
+        }
+        input[type="number"] {
+            width: 60px;
+        }
+        .right-image {
+        float: right;
+         margin-left: 15px;
+                    }
+        .right-image-bottom {
+        position: absolute;
+        bottom: 0;                
+        right: 0;               
+        margin: 20px;   
+        }
+        .right-image-idk {
+        position: relative;      
+        height: 100vh;            
+        width: 100%;              
+        border: 1px solid black;   
+}
+    </style>
+    <h1>Deepwoken Builder</h1>
+    <h4>owned by glibatech</h4>
+    <h5>znam da esteticki ne izgleda lepo ali sam proveo bukvalno 6 sati pokusavajuci da scrapujem vikipediju i iznervirao se i nisam imao zivaca za CSS posle toga </h5>
+    <h5>Kliknite choose file i odaberite talenti.txt. Ukucajte statistike i ako postoje talenti sa tim statistikama, izbacice ih.</h5>
+</head>
+<body>
+
+    <img src="cooked.jpg" alt="cooked" style="width:400px;height:300px;" class="right-image">
+    <img src="Kaido.jpg" alt="Kaido" style="width:400px;height:300px;" class="right-image-bottom">
+    <img src="primadon.jpg" alt="primadon" style="width:400px;height:300px;" class="right-image">
+
+
+    <input type="file" id="fileInput">
+    
+    <div class="stat-row">
+        <label for="Str">Strength:</label>
+        <input type="number" id="Str" placeholder="0">
+    </div>
+    <div class="stat-row">
+        <label for="Ftd">Fortitude:</label>
+        <input type="number" id="Ftd" placeholder="0">
+    </div>
+    <div class="stat-row">
+        <label for="Agil">Agility:</label>
+        <input type="number" id="Agil" placeholder="0">
+    </div>
+    <div class="stat-row">
+        <label for="Int">Intelligence:</label>
+        <input type="number" id="Int" placeholder="0">
+    </div>
+    <div class="stat-row">
+        <label for="wlp">Willpower:</label>
+        <input type="number" id="wlp" placeholder="0">
+    </div>
+    <div class="stat-row">
+        <label for="chr">Charisma:</label>
+        <input type="number" id="chr" placeholder="0">
+    </div>
+    <div class="stat-row">
+        <label for="elm">Element:</label>
+        <input type="number" id="elm" placeholder="0">
+    </div>
+
+    <button onclick="searchFile()">Search File</button>
+    <pre id="output"></pre>
+
+<script>
+function searchFile() {
+    const fileInput = document.getElementById('fileInput');
+    const outputDiv = document.getElementById('output');
+    const file = fileInput.files[0];
+
+    if (!file) {
+        outputDiv.textContent = "Odaberite bazu podataka";
+        return;
+    }
+
+    const stats = {
+        Str: parseInt(document.getElementById('Str').value.trim() || "0"),
+        Ftd: parseInt(document.getElementById('Ftd').value.trim() || "0"),
+        Agil: parseInt(document.getElementById('Agil').value.trim() || "0"),
+        Int: parseInt(document.getElementById('Int').value.trim() || "0"),
+        wlp: parseInt(document.getElementById('wlp').value.trim() || "0"),
+        chr: parseInt(document.getElementById('chr').value.trim() || "0"),
+        elm: parseInt(document.getElementById('elm').value.trim() || "0")
+    };
+
+    const reader = new FileReader();
+    reader.onload = function(e) {
+        const lines = e.target.result.split('\n');
+        const results = [];
+
+        lines.forEach((line, index) => {
+            if (index === 0) return; 
+
+            const parts = line.split(',');
+            const talentStats = {};
+            parts.slice(1).forEach(p => {
+                const [k, v] = p.split(':');
+                talentStats[k.trim()] = parseInt(v);
+            });
+
+            let match = true;
+            for (const key in stats) {
+                if (talentStats[key] === undefined) talentStats[key] = 0;
+                if (talentStats[key] > stats[key]) {
+                    match = false;
+                    break;
+                }
+            }
+
+            if (match) results.push(line);
+        });
+
+        outputDiv.textContent = results.length ? results.join('\n') : "Nema talenata sa tim statistikama ili manjom vrednošću.";
+    };
+
+    reader.readAsText(file);
+}
+</script>
+
+</body>
+
+</html>
