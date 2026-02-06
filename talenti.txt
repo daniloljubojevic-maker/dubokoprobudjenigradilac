@@ -1,61 +1,77 @@
-TalentName,Str: number,Ftd: number,Agil: number,Int: number,wlp: number,chr: number,elm: number
-Conditioned Runner,Str: 0,Ftd: 25,Agil: 25,Int: 0,wlp: 0,chr: 0,elm: 0
-Exoskeleton,Str: 0,Ftd: 40,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
-Spine Cutter,Str: 25,Ftd: 0,Agil: 25,Int: 0,wlp: 0,chr: 0,elm: 0
-To The Finish,Str: 0,Ftd: 50,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
-Unwavering Resolve,Str: 40,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
-Showstopper,Str: 40,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
-Tough Love,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 25,elm: 0
-Disbelief,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 25,chr: 0,elm: 0
-Overflowing Dam,Str: 0,Ftd: 0,Agil: 0,Int: 40,wlp: 0,chr: 0,elm: 0
-Ghost,Str: 0,Ftd: 0,Agil: 40,Int: 0,wlp: 0,chr: 0,elm: 0
-Harsh Response,Str: 25,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
-Speed Demon,Str: 0,Ftd: 0,Agil: 25,Int: 0,wlp: 0,chr: 0,elm: 0
-Dazing Finisher,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 55,elm: 0
-Breathing Exercise,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 5,chr: 0,elm: 0
-Neuroplasticity,Str: 0,Ftd: 0,Agil: 0,Int: 35,wlp: 35,chr: 35,elm: 0
-Return to the Dark Ages,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
-Million Ton Piercer,Str: 100,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
-Brick Wall,Str: 0,Ftd: 100,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
-Piercing Will,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 100,chr: 0,elm: 0
-Collapsed Lung,Str: 100,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
-Reinforced Armor,Str: 0,Ftd: 50,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
-Last Resort,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 35,chr: 0,elm: 0
-Master Craftsman,Str: 0,Ftd: 0,Agil: 0,Int: 45,wlp: 0,chr: 0,elm: 0
-Ether Conduit,Str: 0,Ftd: 0,Agil: 0,Int: 30,wlp: 0,chr: 0,elm: 0
-Charismatic Cast,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 25,elm: 0
-Risky Moves,Str: 0,Ftd: 0,Agil: 25,Int: 0,wlp: 0,chr: 0,elm: 0
-Safety Dance,Str: 0,Ftd: 0,Agil: 25,Int: 0,wlp: 0,chr: 0,elm: 0
-Observation,Str: 0,Ftd: 0,Agil: 25,Int: 0,wlp: 0,chr: 0,elm: 0
-Jetstriker,Str: 0,Ftd: 0,Agil: 75,Int: 0,wlp: 0,chr: 0,elm: 0
-Cult of Personality,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 100,elm: 0
-Audacity,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 100,elm: 0
-Not A Scratch,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 100,chr: 0,elm: 0
-Had Enough,Str: 100,Ftd: 0,Agil: 0,Int: 0,wlp: 100,chr: 0,elm: 0
-Cope Through Comedy,Str: 0,Ftd: 100,Agil: 0,Int: 0,wlp: 0,chr: 100,elm: 0
-Shattering Blow,Str: 40,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
-Piercing Blow,Str: 80,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
-Berserk,Str: 80,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
-Warrior's Respite,Str: 0,Ftd: 15,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
-Bulldozer,Str: 0,Ftd: 25,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
-Impervious Slumber,Str: 0,Ftd: 50,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
-Thresher Claws,Str: 25,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
-Carnivore,Str: 5,Ftd: 0,Agil: 0,Int: 0,wlp: 5,chr: 0,elm: 0
-Kick Off,Str: 0,Ftd: 0,Agil: 20,Int: 0,wlp: 0,chr: 0,elm: 0
-Vanishing Followup,Str: 0,Ftd: 0,Agil: 50,Int: 0,wlp: 0,chr: 0,elm: 0
-Air Counter,Str: 0,Ftd: 0,Agil: 65,Int: 0,wlp: 0,chr: 0,elm: 0
-Tap Dancer,Str: 0,Ftd: 0,Agil: 65,Int: 0,wlp: 0,chr: 0,elm: 0
-Perfect Flash,Str: 0,Ftd: 0,Agil: 0,Int: 25,wlp: 0,chr: 0,elm: 0
-Everchanging Aegis,Str: 0,Ftd: 0,Agil: 0,Int: 25,wlp: 0,chr: 0,elm: 0
-Eureka,Str: 0,Ftd: 0,Agil: 0,Int: 30,wlp: 0,chr: 0,elm: 0
+Concussive Force,Str: 15,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Concussion,Str: 20,Ftd: 15,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Strong Stern,Str: 15,Ftd: 25,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Shield Breaker,Str: 60,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Knuckle Guard,Str: 25,Ftd: 55,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Moving Fortress,Str: 0,Ftd: 5,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Braced Collapse,Str: 0,Ftd: 25,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Grand Support,Str: 0,Ftd: 40,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Dancing Guard,Str: 0,Ftd: 55,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Down to your Level,Str: 0,Ftd: 60,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Defensive Reprisal,Str: 0,Ftd: 65,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Reinforced Armor,Str: 0,Ftd: 90,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Steady Footing,Str: 10,Ftd: 0,Agil: 10,Int: 0,wlp: 0,chr: 0,elm: 0
+Steady Nerves,Str: 15,Ftd: 0,Agil: 45,Int: 0,wlp: 0,chr: 0,elm: 0
+Cheap Shot,Str: 0,Ftd: 0,Agil: 65,Int: 0,wlp: 0,chr: 0,elm: 0
+Pursuit,Str: 0,Ftd: 0,Agil: 75,Int: 0,wlp: 0,chr: 0,elm: 0
+Dustlunge,Str: 0,Ftd: 0,Agil: 90,Int: 0,wlp: 0,chr: 0,elm: 0
+None Left Behind,Str: 0,Ftd: 0,Agil: 100,Int: 0,wlp: 0,chr: 0,elm: 0
+Crippling Comeuppance,Str: 0,Ftd: 0,Agil: 100,Int: 0,wlp: 0,chr: 0,elm: 0
+Ether Overdrive,Str: 0,Ftd: 0,Agil: 0,Int: 100,wlp: 0,chr: 0,elm: 0
+Neural Overload,Str: 0,Ftd: 0,Agil: 0,Int: 85,wlp: 0,chr: 0,elm: 0
+Placebo Effect,Str: 0,Ftd: 0,Agil: 0,Int: 60,wlp: 0,chr: 0,elm: 0
+Turtle Shell,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 20,chr: 0,elm: 0
+Underdog,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 35,chr: 0,elm: 0
+Unfazed,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 50,chr: 0,elm: 0
+Against All Odds,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 65,chr: 0,elm: 0
+Defiance,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 70,chr: 0,elm: 0
+Emergency Reserves,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 80,chr: 0,elm: 0
+Rule Through Fear,Str: 50,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 85,elm: 0
+Command: Summon,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 80,elm: 0
+Mental Fortress,Str: 0,Ftd: 30,Agil: 0,Int: 0,wlp: 30,chr: 0,elm: 0
+Heavy Hitter,Str: 15,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0,Hvy: 25
+Destructive Recovery,Str: 25,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0,Hvy: 40
+Unstoppable Force,Str: 25,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0,Hvy: 40
+Air Rending,Str: 25,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0,Lht: 40
+Flashdraw Strike,Str: 0,Ftd: 0,Agil: 25,Int: 0,wlp: 0,chr: 0,elm: 0,Med: 50
+Leg Shot,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0,Med: 80
+Hip Shooter,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0,Lht: 25,Med: 50
+Switchblade,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0,Lht: 50,Med: 50
+Azure Flames,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 40,chr: 0,elm: 70
+Undying Flame,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 40,chr: 0,elm: 40
+The Floor is Lava,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 100
+Unyielding Frost,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 100
+Static Link,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 40
+Arcing Tension,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 60
+Wind Passage,Str: 0,Ftd: 0,Agil: 30,Int: 0,wlp: 0,chr: 0,elm: 40
+Suffocating Impact,Str: 15,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 35
+Darkness Manifest,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 80
+Ironsinger's Instinct,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 75
+Temperature Shock,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 80
+Lava Serpent,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 40
+Crystallization,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 40
+Twisted Puppets,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 80
+Thresher Scales,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Chain of Perfection,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Excavator,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Windwaker,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 50
+Diver Apprentice,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
 Heretic's Sutra,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 80,chr: 0,elm: 0
-Old Habits Die Hard,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 25,chr: 0,elm: 0
-Golden Tongue,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 40,elm: 0
+Disbelief,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 25,chr: 0,elm: 0
+Last Resort,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 35,chr: 0,elm: 0
+Iron Will,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 40,chr: 0,elm: 0
+Piercing Will,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 80,chr: 0,elm: 0
+Ether Conduit,Str: 0,Ftd: 0,Agil: 0,Int: 30,wlp: 0,chr: 0,elm: 0
+Eureka,Str: 0,Ftd: 0,Agil: 0,Int: 30,wlp: 0,chr: 0,elm: 0
 Manipulator,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 75,elm: 0
 Unnecessary Theatrics,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 75,elm: 0
-Grip Eater,Str: 10,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
-Swift Blade,Str: 0,Ftd: 0,Agil: 10,Int: 0,wlp: 0,chr: 0,elm: 0
-Last Stand,Str: 0,Ftd: 25,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
-A World Without Song,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 50,chr: 0,elm: 0
-Iron Will,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 40,chr: 0,elm: 0
-Raging Bull,Str: 50,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Precise Swing,Str: 25,Ftd: 0,Agil: 15,Int: 0,wlp: 0,chr: 0,elm: 0
+Strong Hold,Str: 30,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Wyvern's Claw,Str: 15,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Flashboil,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 60
+Residual Heat,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 80
+Melt-and-Merge,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 80
+Million Ton Piercer,Str: 100,Ftd: 0,Agil: 0,Int: 0,wlp: 0,chr: 0,elm: 0
+Brick Wall,Str: 0,Ftd: 100,Agil: 0,Int: 0,wlp: 100,chr: 0,elm: 0
+Tap Dancer,Str: 0,Ftd: 0,Agil: 65,Int: 0,wlp: 0,chr: 0,elm: 0
+Not a Scratch,Str: 0,Ftd: 0,Agil: 0,Int: 0,wlp: 100,chr: 0,elm: 0
